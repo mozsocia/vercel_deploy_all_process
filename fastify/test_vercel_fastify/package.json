@@ -1,0 +1,18 @@
+{
+  "name": "fastify-api",
+  "version": "1.0.0",
+  "description": "Fastify API with multiple routes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.28.1",
+    "@fastify/static": "^7.0.4"
+
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

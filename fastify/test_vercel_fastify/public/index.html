@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Express Static Files</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        ul {
+            line-height: 1.6;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Express.js Static File Serving</h1>
+        <p>This is a sample HTML file served from the public directory.</p>
+        
+        <h2>Available Endpoints:</h2>
+        <ul>
+            <li><a href="/api/data">/api/data</a> - Returns JSON data</li>
+            <li><a href="/health">/health</a> - Returns HTML health check</li>
+            <li><a href="/index.html">/index.html</a> - This page (served statically)</li>
+        </ul>
+        
+        <p>Any file placed in the <code>public</code> directory will be accessible via the root path.</p>
+    </div>
+</body>
+</html>
